@@ -85,7 +85,7 @@ mern-wishlist-app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mern-wishlist-app.git
+git clone https://github.com/ajinkya029/mern-wishlist-app.git
 ```
 
 ### 2. Navigate to the project directory
